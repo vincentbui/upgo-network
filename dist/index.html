@@ -6,15 +6,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>UPGO — Mạng lưới cho mọi cú bứt phá</title>
   <meta name="description"
-    content="UPGO kết nối Publisher, Media Buyer và Affiliate Agency với hệ thống offer đa dạng, minh bạch tại nhiều thị trường." />
+    content="UPGO là Mạng Lưới Affiliate toàn cầu — nơi kết nối Publisher, Media Buyer và Affiliate Agency với hệ thống sản phẩm đa dạng, minh bạch tại nhiều thị trường." />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css" />
-  <link rel="stylesheet" href="./motion.css?v=final-contrast" />
+  <link rel="stylesheet" href="./styles.css?v=20260922d" />
+  <link rel="stylesheet" href="./motion.css?v=20260922d" />
 </head>
 
 <body class="splash-active">
@@ -26,12 +26,14 @@
   </div>
   <div class="ticker" aria-label="Cập nhật mới nhất">
     <div class="ticker-track">
-      <span><b>MỚI</b> UPGO chính thức mở đăng ký Publisher tại Việt Nam</span>
-      <span><b>EVENT</b> Launch Week — ưu tiên hỗ trợ Publisher đầu tiên</span>
-      <span><b>OFFER</b> Danh mục Nutra mới đang được cập nhật</span>
-      <span><b>PAYOUT</b> Lịch thanh toán linh hoạt, đối soát minh bạch</span>
-      <span aria-hidden="true"><b>MỚI</b> UPGO chính thức mở đăng ký Publisher tại Việt Nam</span>
-      <span aria-hidden="true"><b>EVENT</b> Launch Week — ưu tiên hỗ trợ Publisher đầu tiên</span>
+      <span><b>MỚI</b> UpGo chính thức mở đăng ký Publisher tại Việt Nam</span>
+      <span><b>SỰ KIỆN</b> Webinar “Scale traffic ngách TPCN cùng UpGo” — 28/08</span>
+      <span><b>SẢN PHẨM</b> Vừa thêm 5 sản phẩm mới, AR trung bình cao</span>
+      <span><b>THÔNG BÁO</b> Lịch thanh toán tuần — Thứ 6 hàng tuần</span>
+      <span aria-hidden="true"><b>MỚI</b> UpGo chính thức mở đăng ký Publisher tại Việt Nam</span>
+      <span aria-hidden="true"><b>SỰ KIỆN</b> Webinar “Scale traffic ngách TPCN cùng UpGo” — 28/08</span>
+      <span aria-hidden="true"><b>SẢN PHẨM</b> Vừa thêm 5 sản phẩm mới, AR trung bình cao</span>
+      <span aria-hidden="true"><b>THÔNG BÁO</b> Lịch thanh toán tuần — Thứ 6 hàng tuần</span>
     </div>
   </div>
 
@@ -41,10 +43,15 @@
       <img class="brand-logo-dark" src="./upgo-logo-light.svg" alt="UPGO" />
     </a>
     <nav class="desktop-nav" aria-label="Điều hướng chính">
-      <a href="#about">Về UPGO</a><a href="#offers">Offers</a><a href="#advantages">Vì sao chọn UPGO</a><a
+      <a href="#about">Về UPGO</a><a href="#offers">Sản phẩm</a><a href="#advantages">Vì sao chọn UPGO</a><a
         href="#insights">Blog</a><a href="#contact">Liên hệ</a>
     </nav>
     <div class="header-actions">
+      <div class="lang-switcher" id="lang-switcher" role="group" aria-label="Chọn ngôn ngữ">
+        <button class="lang-btn is-active" type="button" data-lang="vi" title="Tiếng Việt">VN</button>
+        <span class="lang-divider"></span>
+        <button class="lang-btn" type="button" data-lang="en" title="English">EN</button>
+      </div>
       <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Chuyển chế độ sáng / tối"
         title="Chuyển chế độ sáng / tối">
         <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
@@ -93,7 +100,15 @@
           <span class="theme-mode-text">Sáng / Tối</span>
         </button>
       </div>
-      <a href="#about">Về UPGO</a><a href="#offers">Offers</a><a href="#advantages">Vì sao chọn UPGO</a><a
+      <div class="mobile-nav-lang-row">
+        <span class="mobile-nav-lang-label">Ngôn ngữ:</span>
+        <div class="lang-switcher lang-switcher-mobile" id="lang-switcher-mobile" role="group" aria-label="Chọn ngôn ngữ">
+          <button class="lang-btn is-active" type="button" data-lang="vi">VN</button>
+          <span class="lang-divider"></span>
+          <button class="lang-btn" type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+      <a href="#about">Về UPGO</a><a href="#offers">Sản phẩm</a><a href="#advantages">Vì sao chọn UPGO</a><a
         href="#insights">Blog</a><a href="#contact">Liên hệ</a>
       <a class="button pending-link" href="#">Đăng ký Publisher ↗</a>
     </nav>
@@ -102,10 +117,10 @@
   <main id="top">
     <section class="event-banner section-shell" aria-label="Sự kiện nổi bật">
       <div class="event-copy">
-        <div class="event-label"><span>LAUNCH WEEK</span></div>
-        <h2>Thế hệ Publisher đầu tiên. Cùng UPGO.</h2>
-        <p>Khởi đầu cùng Affiliate Manager, tìm Offer phù hợp với nguồn Traffic của bạn.</p>
-        <a href="#contact" class="text-link">Xem chi tiết <span>↗</span></a>
+        <div class="event-label"><span>EVENT</span></div>
+        <h2>UPGO Launch Week — Ưu Đãi Đăng Ký Publisher Đầu Tiên</h2>
+        <p>Tham gia ngay trong tuần ra mắt để nhận hỗ trợ ưu tiên từ Affiliate Manager và cơ hội tăng payout cho campaign đầu tiên.</p>
+        <a href="#contact" class="text-link">Xem Chi Tiết <span>↗</span></a>
       </div>
       <div class="event-art" aria-hidden="true">
         <img class="event-visual is-active" src="./event-launch-sharp.png" alt="" width="1536" height="1024" />
@@ -125,7 +140,7 @@
       <article class="audience-card audience-publisher">
         <div>
           <p>DÀNH CHO PUBLISHER</p>
-          <h2>Tìm Offer. Chạy Traffic. Scale.</h2>
+          <h2>Tìm sản phẩm. Chạy Traffic. Scale.</h2>
         </div>
         <a class="audience-button pending-link" href="#">Tham gia ngay <span>↗</span></a>
       </article>
@@ -136,8 +151,7 @@
         <p class="eyebrow"><span></span> GLOBAL AFFILIATE NETWORK</p>
         <h1>Mạng lưới cho mọi cú <em>bứt phá.</em></h1>
         <p class="hero-position">The Network for Scale.</p>
-        <p class="hero-description">UPGO kết nối Publisher, Media Buyer và Affiliate Agency với hệ thống Offer đa dạng,
-          minh bạch tại nhiều thị trường.</p>
+        <p class="hero-description">UPGO là Mạng Lưới Affiliate toàn cầu — nơi kết nối Publisher, Media Buyer và Affiliate Agency với hệ thống sản phẩm đa dạng, minh bạch tại nhiều thị trường.</p>
         <div class="hero-actions">
           <a class="button pending-link" href="#">Bắt đầu Scale <span>↗</span></a>
           <a class="button button-outline pending-link" href="#">Liên hệ qua Telegram</a>
@@ -161,7 +175,7 @@
         <div class="signal-card signal-a"><small>PERFORMANCE</small><strong>Ready to scale</strong></div>
         <div class="signal-card signal-b"><small>NETWORK</small><strong>VN → SEA</strong></div>
       </div>
-      <div class="process-line" aria-label="Quy trình UPGO"><span>01 <b>FIND OFFERS</b></span><i>→</i><span>02 <b>RUN
+      <div class="process-line" aria-label="Quy trình UPGO"><span>01 <b>TÌM SẢN PHẨM</b></span><i>→</i><span>02 <b>CHẠY
             TRAFFIC</b></span><i>→</i><span>03 <b>SCALE</b></span></div>
     </section>
 
@@ -238,10 +252,10 @@
       <div class="section-shell">
         <div class="section-heading offer-heading">
           <div>
-            <p class="eyebrow light"><span></span> TOP 5 PERFORMING OFFERS</p>
-            <h2>Top Offer độc quyền<br />từ <em>UPGO.</em></h2>
+            <p class="eyebrow light"><span></span> TOP 5 SẢN PHẨM CHUYỂN ĐỔI CAO</p>
+            <h2>Các Top Sản Phẩm<br /><span class="nowrap">Độc Quyền Từ <em>UPGO.</em></span></h2>
           </div>
-          <p>Top 5 Offer đang được ưu tiên tại Indonesia, Thái Lan và Malaysia.</p>
+          <p>Những sản phẩm đang có hiệu suất tốt nhất trong hệ thống UPGO — cập nhật theo dữ liệu thực tế từ Affiliate Manager.</p>
         </div>
         <div class="offer-geo-filter" role="tablist" aria-label="Lọc Offer theo thị trường">
           <span class="filter-label">KHU VỰC:</span>
@@ -260,7 +274,7 @@
             <div class="offer-info">
               <div class="offer-tags"><span id="offer-category">🦴 XƯƠNG KHỚP</span><span id="offer-rank">TOP 1</span>
               </div>
-              <p class="demo-label">TOP PERFORMING OFFER</p>
+              <p class="demo-label">TOP SẢN PHẨM CHUYỂN ĐỔI CAO</p>
               <div class="offer-title-row">
                 <h3 id="offer-name">Megamove390-id</h3>
                 <button class="copy-offer-btn" id="copy-offer" type="button" aria-label="Sao chép tên Offer"
@@ -382,7 +396,7 @@
           <p class="eyebrow"><span></span> UPGO INSIGHTS</p>
           <h2>Insight thực chiến.<br /><em>Scale đúng hướng.</em></h2>
         </div>
-        <p>Cập nhật về Offer, Traffic, creative, compliance và cách scale campaign theo từng thị trường.</p>
+        <p>Cập nhật về sản phẩm, traffic, tài nguyên, chính sách và cách scale campaign theo từng thị trường.</p>
       </div>
       <div class="insight-grid">
         <article class="insight-card blue">
@@ -414,8 +428,8 @@
     <section class="final-cta section-shell" id="contact">
       <div>
         <p class="eyebrow light"><span></span> READY TO MOVE FORWARD?</p>
-        <h2>Bứt phá Performance<br />cùng UPGO.</h2>
-        <p>Tiếp cận Offer phù hợp, nhận hỗ trợ trực tiếp từ Affiliate Manager và xây nền tảng để scale volume bền vững.
+        <h2>Bứt Phá Hiệu Quả<br /><span class="nowrap">Quảng Cáo Cùng UPGO.</span></h2>
+        <p>Tiếp cận sản phẩm phù hợp, nhận hỗ trợ trực tiếp từ Affiliate Manager và xây nền tảng để scale volume bền vững.
         </p>
         <div class="hero-actions"><a class="button button-white pending-link" href="#">Bắt đầu ngay <span>↗</span></a><a
             class="button button-outline-white pending-link" href="#">Nói chuyện với Affiliate Manager</a></div>
@@ -431,8 +445,8 @@
         <p>Global Affiliate Network</p>
       </div>
       <div>
-        <h3>KHÁM PHÁ</h3><a href="#about">Về UPGO</a><a href="#offers">Offers</a><a href="#advantages">Vì sao chọn
-          UPGO</a><a href="#insights">Blog</a>
+        <h3>KHÁM PHÁ</h3><a href="#about">Về UPGO</a><a href="#offers">Sản phẩm</a><a href="#advantages">Vì sao chọn
+          UPGO</a><a class="pending-link" href="#">Cách hoạt động</a><a href="#insights">Blog</a>
       </div>
       <div>
         <h3>PHÁP LÝ</h3><a class="pending-link" href="#">Chính sách bảo mật</a><a class="pending-link" href="#">Chính
@@ -540,8 +554,8 @@
   </div>
 
   <div class="toast" role="status" aria-live="polite">Liên kết sẽ được cập nhật trước khi phát hành.</div>
-  <script src="./script.js?v=theme-toggle"></script>
-  <script src="./motion.js?v=theme-toggle"></script>
+  <script src="./script.js?v=20260922e"></script>
+  <script src="./motion.js?v=20260922e"></script>
 </body>
 
 </html>

@@ -1650,3 +1650,124 @@ body.modal-locked {
 
 
 
+
+
+/* ============================================================
+   LANGUAGE SWITCHER (VN | EN)
+   ============================================================ */
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  height: 38px;
+  padding: 3px;
+  background: rgba(16, 25, 61, 0.05);
+  border: 1px solid var(--line, #e5e7ee);
+  border-radius: 10px;
+  transition: all 0.22s ease;
+  user-select: none;
+}
+
+.lang-btn {
+  border: none;
+  background: transparent;
+  color: var(--muted, #666b7b);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 0 10px;
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+  line-height: 1;
+}
+
+.lang-btn:hover {
+  color: #1937f7;
+}
+
+.lang-btn.is-active {
+  background: #1937f7;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(25, 55, 247, 0.28);
+}
+
+.lang-divider {
+  width: 1px;
+  height: 14px;
+  background: var(--line, #e5e7ee);
+  margin: 0 1px;
+  transition: opacity 0.15s ease;
+}
+
+/* Dark mode styling for language switcher */
+[data-theme="dark"] .lang-switcher {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+[data-theme="dark"] .lang-btn {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+[data-theme="dark"] .lang-btn:hover {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .lang-btn.is-active {
+  background: #3b82f6;
+  color: #ffffff;
+  box-shadow: 0 2px 10px rgba(59, 130, 246, 0.4);
+}
+
+[data-theme="dark"] .lang-divider {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Mobile language row */
+.mobile-nav-lang-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid var(--line, #e5e7ee);
+}
+
+.mobile-nav-lang-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted, #666b7b);
+}
+
+.lang-switcher-mobile {
+  height: 38px;
+  border-radius: 8px;
+}
+
+.lang-switcher-mobile .lang-btn {
+  height: 30px;
+  padding: 0 12px;
+  font-size: 12px;
+}
+
+
+/* Heading line balance and nowrap utilities */
+.nowrap {
+  white-space: nowrap;
+}
+
+.offer-heading h2,
+.final-cta h2 {
+  text-wrap: balance;
+}
+
+@media (min-width: 1050px) {
+  .section-heading.offer-heading {
+    grid-template-columns: 1.25fr 0.75fr;
+  }
+}

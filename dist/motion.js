@@ -103,11 +103,23 @@
   }
   const banner = document.querySelector('.event-banner');
   const copy = banner.querySelector('.event-copy');
-  const events = [
-    ['LAUNCH WEEK','Thế hệ Publisher đầu tiên. Cùng UPGO.','Khởi đầu cùng Affiliate Manager, tìm Offer phù hợp với nguồn Traffic của bạn.'],
-    ['WEBINAR','Từ test đến scale. Cùng chuyên gia.','Chọn Offer, test creative, tối ưu campaign. Lịch chia sẻ đang được cập nhật.'],
-    ['OFFER UPDATE','Offer mới. Cơ hội mới tại SEA.','Khám phá Nutra & Beauty cho nguồn Traffic của bạn. Danh mục đang được cập nhật.']
-  ];
+  const eventTranslations = {
+    vi: [
+      ['EVENT', 'UPGO Launch Week — Ưu Đãi Đăng Ký Publisher Đầu Tiên', 'Tham gia ngay trong tuần ra mắt để nhận hỗ trợ ưu tiên từ Affiliate Manager và cơ hội tăng payout cho campaign đầu tiên.', 'Xem Chi Tiết <span>↗</span>'],
+      ['WEBINAR', 'Scale Traffic Ngách TPCN Cùng UPGO — 28/08', 'Webinar chuyên sâu cùng chuyên gia: Tối ưu creative, chọn sản phẩm và scale traffic hiệu quả.', 'Đăng Ký Tham Gia <span>↗</span>'],
+      ['SẢN PHẨM MỚI', '5 Dòng TPCN Mới Lên Kệ — AR Vượt Trội', 'Vừa bổ sung 5 sản phẩm Nutra độc quyền với tỷ lệ duyệt (AR) cao tại Indonesia, Thái Lan, Malaysia.', 'Khám Phá Ngay <span>↗</span>']
+    ],
+    en: [
+      ['EVENT', 'UPGO Launch Week — First Publisher Sign-up Rewards', 'Join during launch week to receive priority Affiliate Manager support and boosted payout for your first campaign.', 'View Details <span>↗</span>'],
+      ['WEBINAR', 'Scale Nutra Traffic with UPGO — Aug 28', 'Expert webinar: Optimizing creatives, selecting high-converting products, and scaling traffic sustainably.', 'Register Now <span>↗</span>'],
+      ['NEW PRODUCTS', '5 New Nutra Products Added — High AR', 'Just added 5 exclusive high-converting Nutra products with top approval rates in Indonesia, Thailand, and Malaysia.', 'Explore Now <span>↗</span>']
+    ]
+  };
+  function getLangEvents() {
+    const lang = localStorage.getItem('upgo_lang_preference') || 'vi';
+    return eventTranslations[lang] || eventTranslations.vi;
+  }
+  const events = eventTranslations.vi;
   const controls = document.createElement('div'); controls.className='event-controls'; controls.setAttribute('aria-label','Điều khiển banner');
   let index=0, paused=reduced.matches, hovered=false, focused=false;
   const buttons=events.map((event,i) => {
@@ -135,13 +147,19 @@
       const out=copy.animate([{opacity:1},{opacity:0}],{duration:160,fill:'forwards'});
       await out.finished.catch(()=>{});if(revision!==eventRevision)return;out.cancel();
     }
-    copy.querySelector('h2').textContent=events[next][1];copy.querySelector('p').textContent=events[next][2];
-    copy.querySelector('.event-label span').textContent=events[next][0];
+    const curEvents = getLangEvents();
+    const curItem = curEvents[next] || curEvents[0];
+    copy.querySelector('h2').textContent = curItem[1];
+    copy.querySelector('p').textContent = curItem[2];
+    copy.querySelector('.event-label span').textContent = curItem[0];
+    const ctaBtn = copy.querySelector('.text-link');
+    if (ctaBtn && curItem[3]) ctaBtn.innerHTML = curItem[3];
     buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(next===j)));
     visuals.forEach((img,j)=>img.classList.toggle('is-active',next===j));
     if(animate)copy.animate([{opacity:0,transform:reduced.matches?'none':'translateY(8px)'},{opacity:1,transform:'none'}],{duration:440,easing:'cubic-bezier(.2,.7,.2,1)'});
   }
   render(0,false);
+  window.__renderEventBanner = () => render(index, false);
   banner.addEventListener('pointerenter',()=>{hovered=true;});banner.addEventListener('pointerleave',()=>{hovered=false;});
   banner.addEventListener('focusin',()=>{focused=true;});banner.addEventListener('focusout',e=>{focused=banner.contains(e.relatedTarget);});
   window.setInterval(()=>{if(!paused&&!hovered&&!focused&&!document.hidden&&!reduced.matches)render((index+1)%events.length);},6500);
@@ -198,3 +216,7 @@
 
   document.addEventListener('keydown',e=>{if(e.key==='Escape'){mobileNav.classList.remove('open');menuToggle.setAttribute('aria-expanded','false');}});
 })();
+
+  window.addEventListener('upgo:langchange', () => {
+    try { if (typeof render === 'function') render(index, false); } catch(e){}
+  });
