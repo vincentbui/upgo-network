@@ -1,0 +1,55 @@
+/* Banner Giáng sinh: mọi luật đều nằm dưới .is-xmas (xmas.js bật/tắt), banner mặc định không bị đụng tới. */
+.is-xmas .hero {
+  padding: 120px 72px 64px;
+  background: linear-gradient(135deg, #0f1a50 0%, #122986 32%, #1731a0 47%, #183ab6 63%, #1f4be8 95%);
+}
+.is-xmas .hero:before,
+.is-xmas .hero .orbit,
+.is-xmas .hero .process-line { display: none; }
+
+.is-xmas .hero .eyebrow:after { content: "· MERRY CHRISTMAS"; margin-left: -5px; }
+.is-xmas .hero .eyebrow span {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  background: url("./xmas-flake.svg?v=20261222") center / contain no-repeat;
+}
+
+.is-xmas .hero h1 { text-wrap: balance; }
+
+.xmas-art { display: none; pointer-events: none; user-select: none; }
+.is-xmas .xmas-art { display: block; }
+.is-xmas .hero .xmas-snow { position: absolute; right: 0; bottom: 0; width: 50%; height: 90px; z-index: 0; }
+.is-xmas .hero .xmas-ornaments { position: absolute; top: 0; right: 0; width: 170px; height: 390px; z-index: 1; }
+/* Khung vẽ cây lớn hơn chữ U, nên neo theo % để luôn khớp khi U co giãn. */
+.is-xmas .hero-symbol .xmas-tree {
+  position: absolute;
+  left: -19.8%;
+  top: -22.8%;
+  width: 154.5%;
+  height: 137.2%;
+  max-width: none;
+  z-index: -1;
+}
+
+@media (max-width: 1050px) {
+  .is-xmas .hero { padding: 110px 46px 90px; }
+}
+@media (max-width: 760px) {
+  .is-xmas .hero { padding: 112px 24px 56px; }
+  .is-xmas .hero .eyebrow { gap: 8px; font-size: 10px; letter-spacing: .06em; }
+  .is-xmas .hero .eyebrow:after { margin-left: -4px; }
+  .is-xmas .hero .eyebrow span { width: 22px; height: 22px; }
+  .is-xmas .hero .xmas-ornaments { width: 96px; height: 220px; top: -96px; right: 6px; }
+  .is-xmas .hero .xmas-snow { width: 100%; height: 70px; }
+  .is-xmas .hero-visual {
+    display: block;
+    position: relative;
+    inset: auto;
+    width: 100%;
+    min-height: 370px;
+    margin-top: 44px;
+    opacity: 1;
+  }
+  .is-xmas .hero-symbol { top: 54%; width: 220px; }
+}
